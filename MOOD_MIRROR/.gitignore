@@ -1,0 +1,28 @@
+# Ignore datasets
+dataset/
+*.zip
+
+# Ignore model files if too large (optional)
+*.h5
+*.keras
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter/Colab files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
